@@ -50,6 +50,9 @@ app = Flask(__name__)           # magic: initializes the app and uses a special 
 def hello_world():              # When `/` route is hit (i.e. the homepage), we call this function
     # call models as needed...
     return 'Hello, World!'      # 'Hello, World!' because the view returns to the user
+
+if __name__ == "__main__":
+    app.run()
 ```
 
 Above, I just stuck a bunch of "controllers" in their own file for organization:
