@@ -63,23 +63,25 @@ For #2, this is what you want :sunglasses: https://leportella.com/sqlalchemy-tut
 
 ## The Database
 
-At some point, we'll want to talk about what the database schema should look like.
+Data that powers The Best Book On is currently stored in eight tables.
 
-The project itself is meant to be super easy and solve a very focused problem (which is to our advantage, and hopefully is intuitive for patrons!). I imagine a few tables?
+### Entity-Relationship Diagram
 
-* `Recommendations` - the info a patrons submits when recommending a book
-* `Requests` - the info a patron submits to ask for a recommendation
+![erd](https://user-images.githubusercontent.com/28732543/103822285-d31c3380-503d-11eb-820e-c52a8a6f3d9c.png)
 
+### Table Descriptions
+`recommendations`: Holds recommended books for a specific topic. Users' detailed reviews are stored in the `description` field. Contains an `is_approved` flag, which signifies whether or not a recommendation has been approved by a site moderator.
 
-I'm not even sure the system needs "users" or "books". Perhaps the recommendations and requests just reference an Open Library user ID and edition IDs! (edited) 
+`requests`: Represents a request for the best book on a specific subject. Requests are also subject to moderator approval.
 
-The Recommendations table may be a bit trickier than it seems... because I imagine different recommendations may consider varying numbers of books.
+`books`: A collection of recommended or candidate books.  A book is identified with an Open Library work ID and edition ID.
 
-So it may in fact make sense to have a table called Books and also a "join table" connecting Books to Recommendations called books_to_recommendations
+`topics`: Stores the topics of a recommendation or request (i.e. Physics, Cooking, etc.).
 
-So in total, maybe 4 tables?
+`observations`: Stores a user's observations about a book.
 
-* `requests`
-* `recommendations`
-* `books`
-* `books_to_recommendations`
+`aspects`: Predefined criteria (genre, intended audience, etc.) from which a user can make observations about a book.  Aspects are designed to be displayed in a form. The `multi-choice` flag designates whether an aspect's values should be displayed as checkboxes (`true`) or radio buttons (`false`). Possible responses are stored in the `schema` field.
+
+`upvotes`: Tracks users that agree with a recommendation.
+
+`recommendations_to_books`: Links candidate books to recommendations.
