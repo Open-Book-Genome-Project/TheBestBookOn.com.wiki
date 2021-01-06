@@ -1,9 +1,8 @@
-* [Intro / Technical Overview](https://github.com/Open-Book-Genome-Project/TheBestBookOn.com/wiki/Getting-Started)
 * [Installation](https://github.com/Open-Book-Genome-Project/TheBestBookOn.com#installation)
+* [Running a Dev Server](https://github.com/Open-Book-Genome-Project/TheBestBookOn.com/wiki#Running-a-Dev-Server)
+* [Technical Overview](https://github.com/Open-Book-Genome-Project/TheBestBookOn.com/wiki/Developer-Overview)
 
-# Contributing
-
-## Running a dev server
+# Running a Dev Server
 
 Contributors may be given access to a development server on thebestbookon.com. Each contributor will be allocated their own port e.g. `54321`. The code for `TheBestBookOn.com` will live in their home directory. To start the server:
 
@@ -15,7 +14,7 @@ Contributors may be given access to a development server on thebestbookon.com. E
 6. run the server: python ~/TheBestBookOn.com/bestbook/app.py
 7. access the website by navigating to to `http://thebestbookon.com:5432[0-9]`
 
-## Editing Files Remotely (VSCode)
+## Editing Files Remotely with VSCode
 
 Edit your the Remote Development Extension following https://code.visualstudio.com/docs/remote/ssh
 
