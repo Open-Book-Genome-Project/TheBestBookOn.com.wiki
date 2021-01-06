@@ -1,18 +1,3 @@
-## Next Steps
-
-For thebestbookon.com I think some next steps could be:
-1. getting it setup locally (which should be relatively easy)
-2. Pairing the "Ask" forms down to their simplest features/questions
-3. Implementing the "Offer" form.
-4. adding a database (where Q's & A's can be stored)
-5. writing the db tables in python sqlalchemy (I have plenty of examples to refer to in similar projects)
-6. implementing the /browse or /new recommendations view
-
-#4 is tough annoying because db take up memory on your computer... And we could use docker, but that also adds complexity when the goal is fast learning and not conflating this with tools which may introduce friction. We can mitigate this, for now, by running the database on Open Journal Foundation server
-
-#5 will have the steepest learning curve, which is why it's good, esp. since I have other examples to refer to:
-e.g. https://github.com/Skillsera/api.skillsera.org
-
 ## Reference Example
 
 Another way to make thebestbookon.com easier to develop is by splitting up the code for the front-end and the back-end into 2 projects like I've done for a similar project: Skillsera.
