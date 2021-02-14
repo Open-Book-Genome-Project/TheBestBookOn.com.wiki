@@ -67,7 +67,7 @@ Data that powers The Best Book On is currently stored in eight tables.
 
 ### Entity-Relationship Diagram
 
-![erd](https://user-images.githubusercontent.com/28732543/103822285-d31c3380-503d-11eb-820e-c52a8a6f3d9c.png)
+![Entity-Relationship Diagram](https://user-images.githubusercontent.com/28732543/107884668-45e1bf80-6ec4-11eb-952a-59b94b2c904b.png)
 
 ### Table Descriptions
 `recommendations`: Holds recommended books for a specific topic. Users' detailed reviews are stored in the `description` field. Contains an `is_approved` flag, which signifies whether or not a recommendation has been approved by a site moderator.
@@ -75,6 +75,8 @@ Data that powers The Best Book On is currently stored in eight tables.
 `requests`: Represents a request for the best book on a specific subject. Requests are also subject to moderator approval.
 
 `books`: A collection of recommended or candidate books.  A book is identified with an Open Library work ID and edition ID.
+
+`reviews`: Users' reviews for specific books.
 
 `topics`: Stores the topics of a recommendation or request (i.e. Physics, Cooking, etc.).
 
