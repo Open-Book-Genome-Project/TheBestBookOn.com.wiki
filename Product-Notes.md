@@ -5,6 +5,12 @@
 -- opensyllabus OL user role account?
 - add column to votes table called recipient/submitter (for calculating a submitter's karma)
 
+# upvotes
+# curriculum
+# citations
+
+
+
 Initial Subjects
 - Mathematics -> Calculus
 - Biology ->
